@@ -42,7 +42,14 @@ I love Badminton　🏸　
 - [cfn-lint](https://github.com/aws-cloudformation/cfn-lint/pulls?q=is%3Apr+is%3Amerged+author%3Abadmintoncryer)
   - [fix(E3696): also flag ApplicationLogLevel when LogFormat is Text](https://github.com/aws-cloudformation/cfn-lint/pull/5027)
 - [CloudFormation Validate](https://github.com/aws-cloudformation/cloudformation-validate/pulls?q=is%3Apr+is%3Amerged+author%3Abadmintoncryer)
+  - [feat(rules): reject duplicate S3 lifecycle storage classes, tag keys and rule ids (E9021-E9023)](https://github.com/aws-cloudformation/cloudformation-validate/pull/532)
+  - [feat(rules): validate S3 lifecycle transition order (E9016, E9017)](https://github.com/aws-cloudformation/cloudformation-validate/pull/521)
   - [feat(rules): validate EventBridge event pattern matchers (E9014)](https://github.com/aws-cloudformation/cloudformation-validate/pull/468)
+- [CloudFormation Resource Provider Enhanced Schemas](https://github.com/aws-cloudformation/resource-provider-enhanced-schemas/pulls?q=is%3Apr+is%3Amerged+author%3Abadmintoncryer): 27 merged PRs adding deploy-time constraints for S3, Lambda, RDS, EC2, ELBv2 and Batch. Highlights:
+  - [feat(batch): add JobQueue, SchedulingPolicy, ServiceEnvironment and ConsumableResource constraints](https://github.com/aws-cloudformation/resource-provider-enhanced-schemas/pull/160)
+  - [fix(lambda): add function log group, environment variable, runtime management and VPC constraints](https://github.com/aws-cloudformation/resource-provider-enhanced-schemas/pull/138)
+  - [fix(elbv2): add listener rule constraints](https://github.com/aws-cloudformation/resource-provider-enhanced-schemas/pull/154)
+  - [fix(s3): add lifecycle rule constraints](https://github.com/aws-cloudformation/resource-provider-enhanced-schemas/pull/98)
 - [Grafana](https://github.com/grafana/grafana/pulls?q=is%3Apr+is%3Amerged+author%3Abadmintoncryer)
   - [Alerting: Fix the unnecessary `FolderCreationModal` that is displayed twice](https://github.com/grafana/grafana/pull/94654)
 - [Generative AI Use Cases](https://github.com/aws-samples/generative-ai-use-cases/pulls?q=is%3Apr+is%3Amerged+author%3Abadmintoncryer)
@@ -57,7 +64,7 @@ I love Badminton　🏸　
 
 [![npm](https://img.shields.io/npm/v/cdk-preflight.svg)](https://www.npmjs.com/package/cdk-preflight) [![downloads](https://img.shields.io/npm/dt/cdk-preflight.svg)](https://www.npmjs.com/package/cdk-preflight)
 
-Catch deploy-time CloudFormation failures at `cdk synth` time. A Rego rule pack (3,000+ rules) for the CloudFormation validation engine built into `aws-cdk-lib`.
+Catch deploy-time CloudFormation failures at `cdk synth` time. A Rego rule pack (3,900+ rules) for the CloudFormation validation engine built into `aws-cdk-lib`.
 
 #### <img src="https://raw.githubusercontent.com/badmintoncryer/cfn-exec-policy/main/assets/logo.png" alt="" width="72" align="middle"> [cfn-exec-policy](https://github.com/badmintoncryer/cfn-exec-policy)
 
